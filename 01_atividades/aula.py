@@ -1,1 +1,0 @@
-print("BOM DIA");

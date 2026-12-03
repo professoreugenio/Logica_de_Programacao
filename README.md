@@ -28,4 +28,14 @@ O main é a branch principal do repositório
 
 ## USO DE BRANCH
 git branch
-<!-- listar  -->
+<!-- listar as branch(ramos da árvore principal)  -->
+
+git switch -c nomenovabranch
+<!-- criar um nova branch -->
+
+git switch nomedabranch
+<!-- para mudar de branch -->
+
+git push -u origin nomedabranch
+<!-- sempre na primeira vez, depois
+só use o git push  -->
