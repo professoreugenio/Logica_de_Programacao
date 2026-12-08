@@ -1,0 +1,7 @@
+print("="*40)
+print("ALGORÍTIMO ATENDIMENTO")
+print("="*40)
+print("1. Receber cliente")
+print("2. Identificar necessidade")
+print("3. Registrar atendimento")
+print("4. Encerrar atendimento")
