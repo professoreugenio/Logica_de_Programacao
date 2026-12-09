@@ -1,16 +1,29 @@
+# DESAFIO 2 - Calculadora de idade futura
+
+print("=" * 50)
+print("      CALCULADORA DE IDADE FUTURA")
+print("=" * 50)
+
 # Solicite o nome.
+nome = input("Informe seu nome: ")
+
 # Solicite a idade atual.
+idade = int(input("Informe sua idade atual: "))
+
 # Calcule a idade futura.
+idade_futura = idade + 5
+
 # Exiba o resultado.
-nome = input("Digite seu nome: ")
-idade = int(input("Digite a idade atual: "))
-idadefutura = idade+5
-linha = "="*40
-quebra="\n"
-titulo = "\nCÁLCULO IDADE\n"
-cabecalho = linha+titulo+linha
-print(cabecalho)
+print("=" * 50)
+print("           RESULTADO")
+print("=" * 50)
+
 print(f"Nome: {nome}")
-print(f"idade atual: {idade} anos")
-print(f"Idade futura daqui há 5 anos: {idadefutura} anos")
-print(quebra+linha)
+print(f"Idade atual: {idade} anos")
+print(f"Idade futura: {idade_futura} anos")
+
+print("-" * 50)
+
+print(f"{nome}, daqui a 5 anos você terá {idade_futura} anos.")
+
+print("=" * 50)
