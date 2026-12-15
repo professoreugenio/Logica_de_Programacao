@@ -1,0 +1,1 @@
+Aula 06 – Python. Execute python nome.py ou python3 nome.py. Os exercícios assumem entradas numéricas convertíveis e finitas. Os desafios contêm apenas código inicial. Os dados não persistem entre execuções.
