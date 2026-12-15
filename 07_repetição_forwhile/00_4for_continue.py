@@ -1,6 +1,7 @@
-for numero in range(1, 6):
+for n in range(1, 6):
 
-    if numero == 3:
+    if n == 3:
         continue
+    #pula a numeração
 
-    print(numero)
+    print(n)
